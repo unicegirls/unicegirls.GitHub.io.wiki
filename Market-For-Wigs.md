@@ -22,6 +22,4 @@
 
    Due to physiological reasons, African people's hair usually grows very slowly, so the use of wigs has become the traditional consumption habit of African beauty ladies. Africans are bold in their pursuit of hair style.
 
-05.Braids are the most popular hairstyles
-
    When it comes to African hair art, the most impressive hairstyle should be braided hairstyles, which is very popular in Africa. Due to the complicated steps of this braid, in order to meet the needs of more hairstyles, wigs with decorative braids become their favorite.
