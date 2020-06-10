@@ -5,7 +5,7 @@
   It doesn't mean that I don't like them, the reason is that I found a phenomenon if you walk on the streets of Africa, you will find ten young men in Africa, nine of them are exactly the same shaven headed. 
   Obviously, local barbers in Africa are unfamiliar with men's other hairstyles than shaved heads. ,
 However, this should not blame the barber, nor the African aesthetic.
-  Our daily comb is enough, African girls often need a lot of combs, Even some steel pin combs that we have almost never seen!
+  Our daily comb is enough, African girls often need a lot of combs, Even some steel pin combs that we have almost never seen!![](C:\Users\Administrator\Desktop\文章图片\640 (8).gif)
   It takes a long time for natural hair to stay long, And it is very time-consuming and laborious to care.
 After using various hair care products, Although it feels good to the touch, it is still very unsuitable for concave shape
 Therefore, the local males in Africa basically shave their heads, and the females wear pigtails，Or use a wig to maintain a beautiful appearance.
